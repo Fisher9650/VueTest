@@ -9,4 +9,7 @@ const app = createApp(App)
 app.use(createPinia())
 app.use(router)
 
+console.log('test')
+
+//3-4来了
 app.mount('#app')
